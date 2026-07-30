@@ -4,6 +4,7 @@ function start(){
 
     document.querySelector(".main").style.display="block";
 
-    
+   
+  
 
 }
